@@ -1,0 +1,4 @@
+interface:
+  display_name: "互联网科技竞品分析"
+  short_description: "财报、自然年财务底稿、电话会议与竞争动态研究"
+  default_prompt: "请按互联网科技竞品分析 Skill 建立或更新公司研究档案。正式财务数据以公司财报为准，统一自然年季度口径，生成 Excel 数据底稿、收入和经营利润趋势图及原因与影响分析。"

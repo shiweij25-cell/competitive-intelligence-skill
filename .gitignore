@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated research outputs (keep templates, ignore actual company deliverables)
+01_Financial_Reports/
+02_Financial_Database/
+03_Earnings_Calls/
+04_Business_Developments/
+05_Industry_Research/
+*.log

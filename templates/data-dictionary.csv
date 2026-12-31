@@ -1,0 +1,18 @@
+field,description,example
+company,公司名称,Alphabet
+business_scope,研究业务范围,Google Cloud
+raw_fiscal_label,原始财年季度标签,FY2026 Q1
+period_start,报告期开始日期,2025-07-01
+period_end,报告期结束日期,2025-09-30
+calendar_quarter,自然年季度标签,2025Q3
+metric,指标名称,Revenue
+value,原始数值,15157
+unit,单位,USD million
+currency,币种,USD
+metric_type,flow_or_stock,flow
+reported_or_calculated,披露值或计算值,reported
+source_document,来源文件名称,Quarterly Earnings Release
+publisher,发布方,Company Investor Relations
+publication_date,发布日期,2025-10-28
+url,来源链接,https://example.com
+notes,口径及核验备注,Segment definition updated
